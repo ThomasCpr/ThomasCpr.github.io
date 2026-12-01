@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outlook automation</title>
+<meta name="description" content="Outil personnel qui copie les créneaux de réunion d'un agenda Outlook vers un agenda Google dédié.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Outlook automation</h1>
+  <p class="lead">Outil personnel, non commercial, qui copie les créneaux de mes réunions Outlook dans un agenda Google dédié.</p>
+
+  <h2>Ce que fait l'application</h2>
+  <ul>
+    <li>Elle tourne uniquement sur mon ordinateur et lit mon calendrier Outlook.</li>
+    <li>Elle ne retient que les réunions acceptées ou que j'organise, de 7 jours en arrière à 60 jours en avant.</li>
+    <li>Elle crée dans mon compte Google un agenda nommé « CGI » et y place un événement par réunion. Chaque événement porte seulement un horaire et le titre « Réunion » ou « Réunion client ».</li>
+    <li>Elle tient cet agenda à jour toutes les 30 minutes : ajout, modification, retrait.</li>
+  </ul>
+
+  <h2>Accès demandé à Google</h2>
+  <p>Une seule autorisation : <code>calendar.app.created</code>. Elle permet de créer des agendas secondaires et d'en gérer les événements, uniquement pour les agendas créés par l'application. L'application ne voit ni ne modifie aucun autre agenda, et n'accède à aucune autre donnée du compte Google.</p>
+
+  <h2>Utilisateurs</h2>
+  <p>Ce projet sert à mon usage personnel. Il n'est ni distribué ni proposé à d'autres personnes.</p>
+
+  <p class="links"><a href="privacy.html">Règles de confidentialité</a></p>
+</main>
+</body>
+</html>
